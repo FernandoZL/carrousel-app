@@ -7,7 +7,7 @@
         "php": ">=8.2",
         "ext-pdo_mysql": "*",
         "ext-mbstring": "*",
-        "phpmailer/phpmailer": "^6.9"
+        "phpmailer/phpmailer": "^7.5"
     },
     "config": {
         "optimize-autoloader": true
