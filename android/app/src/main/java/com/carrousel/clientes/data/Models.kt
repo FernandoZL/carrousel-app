@@ -99,7 +99,7 @@ data class Park(
             "El Gran Carchá" to (15.4754 to -90.3115),
             "Interplaza Escuintla" to (14.3168 to -90.7836),
             "Interplaza Xela" to (14.8631 to -91.5472),
-            "Kiddies Centra Norte" to (14.6612 to -90.4538),
+            "Kiddies Centra Norte" to (14.6468210 to -90.4507318),
             "Kiddies Megacentro" to (14.6258 to -90.5624),
             "Kiddies Pradera Palín" to (14.4052 to -90.6968),
             "La Trinidad Coatepeque" to (14.7024 to -91.8632),
